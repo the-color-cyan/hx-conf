@@ -1,0 +1,19 @@
+config.toml
+  s_f876872dc81f14::t_c99c55a806f1d3 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "20ca1512f56229d4e790ce0485c73db0734c780d",
+  "prompts": {},
+  "sessions": {
+    "s_f876872dc81f14": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f26c0-6aa5-78f2-a853-510803d6aa79",
+        "model": "gpt-5.5"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
