@@ -1,0 +1,19 @@
+languages.toml
+  s_7bc96a5fc21e3f::t_5467752d54c87a 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "528eb4197f9829c418bedeeb155142da94d9187d",
+  "prompts": {},
+  "sessions": {
+    "s_7bc96a5fc21e3f": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f2be4-6009-70e6-b71e-99f45eaa77fc",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
