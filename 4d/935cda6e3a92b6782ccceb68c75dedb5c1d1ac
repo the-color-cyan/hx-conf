@@ -1,0 +1,19 @@
+languages.toml
+  s_8c38a69d367452::t_6b879a17446e27 38-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "4d935cda6e3a92b6782ccceb68c75dedb5c1d1ac",
+  "prompts": {},
+  "sessions": {
+    "s_8c38a69d367452": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f2c0f-9171-7b80-8d2d-d97164a7aba5",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
