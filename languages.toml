@@ -35,7 +35,9 @@ config = { cargo = { features = "all" }, check = { command = "clippy" } }
 
 [language-server.gopls]
 command = "gopls"
-config = { build = { allowModfileModifications = false, allowImplicitNetworkAccess = false }, formatting = { gofumpt = false } }
+
+[language-server.gopls.config]
+gofumpt = false
 
 [language-server.pyright]
 command = "pyright-langserver"
