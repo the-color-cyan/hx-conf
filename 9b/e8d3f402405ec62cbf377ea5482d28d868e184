@@ -1,0 +1,19 @@
+config.toml
+  s_40a712f4aa6f10::t_8465896b4f4f44 2-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "9be8d3f402405ec62cbf377ea5482d28d868e184",
+  "prompts": {},
+  "sessions": {
+    "s_40a712f4aa6f10": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "019f2c1c-db35-71be-903c-7c4468f18422",
+        "model": "kimi-for-coding"
+      },
+      "human_author": "cyan <cyan@cyan.fish>"
+    }
+  }
+}
